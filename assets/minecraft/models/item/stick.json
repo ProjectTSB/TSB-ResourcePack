@@ -1596,12 +1596,6 @@
         },
         {
             "predicate": {
-                "custom_model_data": 1647
-            },
-            "model": "item/artifact/stick/1647"
-        },
-        {
-            "predicate": {
                 "custom_model_data": 1648
             },
             "model": "item/artifact/stick/1648"

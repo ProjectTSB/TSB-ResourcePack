@@ -2150,6 +2150,12 @@
             "predicate": {
                 "custom_model_data": 1647
             },
+            "model": "item/artifact/carrot_on_a_stick/1647"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 1648
+            },
             "model": "item/carrot_on_a_stick"
         },
         {
