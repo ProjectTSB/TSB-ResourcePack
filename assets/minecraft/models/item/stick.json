@@ -1568,7 +1568,7 @@
             "predicate": {
                 "custom_model_data": 1614
             },
-            "model": "item/stick"
+            "model": "item/artifact/stick/1614"
         },
         {
             "predicate": {
@@ -4184,7 +4184,13 @@
             "predicate": {
                 "custom_model_data": 20664
             },
-            "model": "item/stick"
+            "model": "item/other/stick/20664"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 20665
+            },
+            "model": "item/other/stick/20665"
         },
         {
             "predicate": {

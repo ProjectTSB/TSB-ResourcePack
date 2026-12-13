@@ -240,6 +240,18 @@
         },
         {
             "predicate": {
+                "custom_model_data": 1579
+            },
+            "model": "item/artifact/ender_eye/1579"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 1580
+            },
+            "model": "item/ender_eye"
+        },
+        {
+            "predicate": {
                 "custom_model_data": 1590
             },
             "model": "item/artifact/ender_eye/1590"

@@ -7652,6 +7652,18 @@
                 0.7
             ]
         },
+        "head": {
+			"translation": [
+                1.75,
+                -27,
+                -4
+            ],
+			"scale": [
+                4,
+                4,
+                4
+            ]
+		},
         "fixed": {
             "translation": [
                 0,
