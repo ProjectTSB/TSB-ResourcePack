@@ -4244,6 +4244,12 @@
             "predicate": {
                 "custom_model_data": 20673
             },
+            "model": "item/other/stick/20673"
+        },
+        {
+            "predicate": {
+                "custom_model_data": 20674
+            },
             "model": "item/stick"
         }
     ]
