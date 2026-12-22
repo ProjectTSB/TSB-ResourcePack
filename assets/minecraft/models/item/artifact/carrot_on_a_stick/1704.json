@@ -1,6 +1,28 @@
 {
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "item/artifact/carrot_on_a_stick/1704"
-    }
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "item/artifact/carrot_on_a_stick/1704"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [80, 90, -12.5],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [80, -90, -12.5],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"firstperson_righthand": {
+			"rotation": [20, 81, 0],
+			"translation": [0, 4.25, 0],
+			"scale": [0.72, 0.72, 0.72]
+		},
+		"firstperson_lefthand": {
+			"rotation": [20, -81, 0],
+			"translation": [0, 4.25, 0],
+			"scale": [0.72, 0.72, 0.72]
+		}
+	}
 }
