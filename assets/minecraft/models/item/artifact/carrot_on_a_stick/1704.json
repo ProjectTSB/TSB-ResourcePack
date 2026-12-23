@@ -15,12 +15,12 @@
 			"scale": [0.6, 0.6, 0.6]
 		},
 		"firstperson_righthand": {
-			"rotation": [20, 81, 0],
+			"rotation": [52.5, 81, 0],
 			"translation": [0, 4.25, 0],
 			"scale": [0.72, 0.72, 0.72]
 		},
 		"firstperson_lefthand": {
-			"rotation": [20, -81, 0],
+			"rotation": [52.5, -81, 0],
 			"translation": [0, 4.25, 0],
 			"scale": [0.72, 0.72, 0.72]
 		}
